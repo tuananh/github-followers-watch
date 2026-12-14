@@ -401,7 +401,6 @@ mipsel64
 mlpao500
 mmstrauss
 mohammadhasanii
-motanelson
 motmaytinh
 mstroeck
 mybui0108
